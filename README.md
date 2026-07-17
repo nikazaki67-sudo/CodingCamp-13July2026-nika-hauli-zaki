@@ -38,7 +38,6 @@ indigo-500">
                 <span id="progress-text" class="text-sm font-bold text-indigo-600">0% Selesai</span>
             </div>
             <div class="w-full bg-slate-100 rounded-full h-3">
-100 rounded-full h-3">
                 <div id="progress-bar" class="bg-indigo-600 h-3 rounded-full transition-all duration-500" style="width: 0%"></div>
             </div>
         </div>
