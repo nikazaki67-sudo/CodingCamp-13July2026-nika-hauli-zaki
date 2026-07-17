@@ -1,6 +1,7 @@
 # CodingCamp-13July2026-nika-hauli-zaki
 mini project Coding Camp 
-indigo-500">
+
+
 <!DOCTYPE html>
 <html lang="id">
 <head>
