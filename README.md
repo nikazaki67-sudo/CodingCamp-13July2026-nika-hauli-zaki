@@ -1,6 +1,77 @@
 # CodingCamp-13July2026-nika-hauli-zaki
 mini project Coding Camp 
 indigo-500">
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SakuTask - Mini Project To-Do List</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts & FontAwesome Icons -->
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+        }
+    </style>
+</head>
+<!-- Menggunakan flex col & justify-center agar seluruh aplikasi bergeser ke tengah vertikal/horizontal sempurna -->
+<body class="bg-slate-50 min-h-screen text-slate-800 flex flex-col justify-center items-center py-12 px-4">
+
+    <!-- Memastikan lebar maksimal terjaga dan rata tengah -->
+    <div class="max-w-4xl w-full mx-auto">
+        
+        <!-- Header: Sekarang Teks Rata Tengah (text-center) -->
+        <header class="text-center mb-8">
+            <h1 class="text-4xl font-bold text-slate-900 tracking-tight">SakuTask</h1>
+            <p class="text-slate-500 mt-2 text-sm sm:text-base">Kelola tugas harianmu dengan lebih terstruktur.</p>
+            <p class="font-semibold text-indigo-600 text-xs mt-2" id="date-string"></p>
+        </header>
+
+        <!-- Tracker Progress -->
+        <div class="bg-white rounded-2xl p-6 shadow-sm border border-slate-100 mb-8">
+            <div class="flex justify-between items-center mb-2">
+                <h2 class="font-semibold text-slate-700">Progres Tugas</h2>
+                <span id="progress-text" class="text-sm font-bold text-indigo-600">0% Selesai</span>
+            </div>
+            <div class="w-full bg-slate-100 rounded-full h-3">
+100 rounded-full h-3">
+                <div id="progress-bar" class="bg-indigo-600 h-3 rounded-full transition-all duration-500" style="width: 0%"></div>
+            </div>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+            <!-- Form Input (Sticky dinonaktifkan agar flexbox bekerja sempurna) -->
+            <div class="md:col-span-1">
+                <div class="bg-white rounded-2xl p-6 shadow-sm border border-slate-100">
+                    <h3 class="text-lg font-bold text-slate-800 mb-4 text-center" id="form-title">Tambah Tugas Sekolahmu dan yang lain</h3>
+                    <form id="todo-form" class="space-y-4">
+                        <input type="hidden" id="edit-id">
+                        <div>
+                            <label class="block text-xs font-semibold text-slate-500 uppercase tracking-wider mb-2">Nama Tugas</label>
+                            <input type="text" id="task-title" required placeholder="Contoh: Belajar JavaScript" 
+                                class="w-full px-4 py-2.5 rounded-xl border border-slate-200 focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:border-indigo-500 transition-all">
+                        </div>
+                        <div>
+                            <label class="block text-xs font-semibold text-slate-500 uppercase tracking-wider mb-2">Kategori</label>
+                            <select id="task-category" class="w-full px-4 py-2.5 rounded-xl border border-slate-200 focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:border-indigo-500 transition-all">
+                                <option value="Pribadi">Pribadi</option>
+                                <option value="Kerja">Pekerjaan</option>
+                                <option value="Belajar">Tugas Belajar</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label class="block text-xs font-semibold text-slate-500 uppercase tracking-wider mb-2">Prioritas</label>
+                            <div class="grid grid-cols-3 gap-2">
+                                <label class="border border-slate-200 rounded-xl p-2 flex flex-col items-center justify-center cursor-pointer hover:bg-slate-50 transition-all has-[:checked]:border-red-500 has-[:checked]:bg-red-50">
+                                    <input type="radio" name="priority" value="Tinggi" class="sr-only" checked>
+                                    <span class="text-xs font-semibold text-red-600">Tinggi</span>
+                                </label>
+                                <label class="border border-slate-200 rounded-xl p-2 flex flex-col items-center justify-center cursor-pointer hover:bg-slate-50 transition-all has-[:checked]:border-amber-500 has-[:checked]:bg-amber-50">
+                                
                     </div>
                     <div class="flex gap-2 w-full sm:w-auto">
                         <button onclick="filterTasks('all')" id="filter-all" class="flex-1 sm:flex-none px-4 py-2 rounded-xl text-xs font-semibold bg-indigo-50 text-indigo-600 transition-all">Semua</button>
