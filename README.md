@@ -22,7 +22,8 @@ mini project Coding Camp
 <!-- Menggunakan flex col & justify-center agar seluruh aplikasi bergeser ke tengah vertikal/horizontal sempurna -->
 <body class="bg-slate-50 min-h-screen text-slate-800 flex flex-col justify-center items-center py-12 px-4">
 
-    <!-- Memastikan lebar maksimal terjaga dan rata tengah -->
+    # Memastikan lebar maksimal terjaga dan rata tengah -->
+    
     <div class="max-w-4xl w-full mx-auto">
         
         <!-- Header: Sekarang Teks Rata Tengah (text-center) -->
